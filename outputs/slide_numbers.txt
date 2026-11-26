@@ -1,0 +1,36 @@
+n=400
+n_noshow=91
+noshow_rate=0.2275
+n_train=280
+n_test=120
+train_noshow=64
+test_noshow=27
+max_depth=3
+min_samples_leaf=10
+v1_depth=3
+v1_leaves=5
+baseline_TN=93
+baseline_FP=0
+baseline_FN=27
+baseline_TP=0
+baseline_accuracy=0.7750
+baseline_precision=0.0000
+baseline_recall=0.0000
+v1_test_TN=86
+v1_test_FP=7
+v1_test_FN=7
+v1_test_TP=20
+v1_test_accuracy=0.8833
+v1_test_precision=0.7407
+v1_test_recall=0.7407
+v1_train_accuracy=0.8393
+baseline_total=-3240.00
+baseline_per=-27.0000
+v1_total=-1260.00
+v1_per=-10.5000
+annual_volume=2000
+annual_baseline=-54000.00
+annual_v1=-21000.00
+annual_improvement=33000.00
+D_leaf=4 D_decision=overbook D_p=0.5577
+E_leaf=6 E_decision=hold E_p=0.0360
